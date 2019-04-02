@@ -4,7 +4,7 @@ Maintain portable, flexible code.
 
 # Comparing JPA to native Hibernate methods
 
-Action   --->   Native Hibernate Method/JPA Method
+**Action   --->   Native Hibernate Method/JPA Method**
 
 Create/Save new Entity  -->  session.save(..)/entityManager.persist(..)
 
